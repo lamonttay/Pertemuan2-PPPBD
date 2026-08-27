@@ -11,6 +11,20 @@
     tools:context=".MainActivity">
 
     <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nama : Ariq Muhammad"
+        android:textAlignment="center"
+        android:textSize="18dp"
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="NIM: 25/566604/SV/27103"
+        android:textAlignment="center"
+        android:textSize="18dp"
+
+    <TextView
         android:id="@+id/tv_number"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
