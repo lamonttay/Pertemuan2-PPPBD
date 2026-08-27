@@ -16,6 +16,8 @@
         android:text="Nama : Ariq Muhammad"
         android:textAlignment="center"
         android:textSize="18dp"
+        android:padding="10dp"
+    />
 
     <TextView
         android:layout_width="match_parent"
@@ -23,6 +25,9 @@
         android:text="NIM: 25/566604/SV/27103"
         android:textAlignment="center"
         android:textSize="18dp"
+        android:padding="10dp"
+    />
+
 
     <TextView
         android:id="@+id/tv_number"
@@ -31,12 +36,15 @@
         android:text="@string/number"
         android:textAlignment="center"
         android:textSize="250sp"
+        android:background="@color/yellow"
         />
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="horizontal">
+        android:orientation="horizontal"
+        android:padding="16dp"
+        >
         <Button
             android:id="@+id/btn_toast"
             android:layout_width="wrap_content"
