@@ -13,23 +13,22 @@
         android:id="@+id/tv_number"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="0"
+        android:text="@string/number"
         android:textAlignment="center"
         android:textSize="250sp"
         />
-    
+
     <Button
+        android:id="@+id/btn_toast"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:id="@+id/btn_toast"
-        android:text="Toast"
-        />
-    
+        android:text="@string/btn_toast" />
+
     <Button
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:id="@+id/btn_count"
-        android:text="Count"
+        android:text="@string/btn_count"
         />
 
 </LinearLayout>
